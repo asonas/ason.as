@@ -15,9 +15,13 @@
 
 - slug: syncstr
   name: Syncstr
-  platform: macOS / iPhone / 音楽プレイヤー
-  description: 自分で管理している音楽ライブラリを、Mac と iPhone で聴くためのプレイヤー。オフラインでも保存したライブラリから再生できます。
+  platform: macOS / iPhone / iPad / 音楽プレイヤー
+  description: Mac のフォルダにある曲をそのまま再生。自分のホストにある音楽は、iPhone や iPad にも保存して持ち歩けます。
   links:
+    - label: 紹介ページ
+      url: /syncstr/
+    - label: プライバシーポリシー
+      url: /syncstr/toc/
     - label: GitHub
       url: https://github.com/asonas/syncstr
 

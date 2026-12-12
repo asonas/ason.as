@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<% title = current_page.data.title
+   description = current_page.data.description
+   canonical = "https://ason.as#{current_page.url.delete_suffix('index.html')}"
+   image = "https://ason.as/images/apps/syncstr.png" %>
+<title><%= escape_html(title) %></title>
+<%= MetaTags.render(title: title, description: description, canonical: canonical,
+    og: { title: title, description: description, image: image, url: :canonical, type: "website" },
+    twitter: { title: title, description: description, image: image, card: "summary" }) %>
+<link rel="icon" href="/images/apps/syncstr.png">
+<link rel="stylesheet" href="/stylesheets/site.css">
+<link rel="stylesheet" href="/stylesheets/syncstr.css">
+</head>
+<body class="syncstr">
+<header class="bar">
+<a class="brand" href="/syncstr/"><img src="/images/apps/syncstr.png" alt="" width="36" height="36">Syncstr</a>
+<nav aria-label="Syncstr">
+<a href="/syncstr/support/">サポート</a>
+<a href="/syncstr/toc/">プライバシー</a>
+<a href="#en" lang="en">English</a>
+</nav>
+</header>
+<main><%= yield %></main>
+<footer class="bar">
+<a href="/">ason.as</a>
+<nav lang="en" aria-label="Help"><a href="/syncstr/support/#en">Support</a><a href="/syncstr/toc/#en">Privacy</a><a href="https://github.com/asonas/syncstr">GitHub</a></nav>
+</footer>
+</body>
+</html>

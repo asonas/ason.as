@@ -19,10 +19,10 @@ html_cache_control = "public, max-age=0, must-revalidate"
 asset_cache_control = "public, max-age=31536000"
 
 # HTMLはハッシュ付きのCSSを参照するので、参照先が揃ってからHTMLを置き換える
-Dir.glob(["**/*.css", "images/**/*"]).each do |file|
+Dir.glob(["**/*.css", "images/**/*", "syncstr/sample/v*/**/*.{m4a,jpg,zip}"]).each do |file|
   next if FileTest.directory?(file)
-  type = MIME::Types.type_for(file).first.to_s
-  client.put_object(bucket: bucket, key: file, body: File.read(file), content_type: type, acl: acl,
+  type = file.end_with?(".m4a") ? "audio/mp4" : MIME::Types.type_for(file).first.to_s
+  client.put_object(bucket: bucket, key: file, body: File.binread(file), content_type: type, acl: acl,
 cache_control: asset_cache_control)
 end
 Dir.glob("**/*.html").each do |file|

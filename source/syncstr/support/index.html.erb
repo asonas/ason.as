@@ -1,0 +1,40 @@
+---
+layout: syncstr
+title: Syncstr サポート
+description: Syncstr の使い方、音楽フォルダとホストの設定、オフライン再生のトラブル対処、お問い合わせ先。
+---
+<article class="prose">
+<h1>Syncstr サポート</h1>
+<p>操作に迷ったときや不具合のご連絡は、X の <a href="https://x.com/asonas">@asonas</a> へダイレクトメッセージでお願いします。プライバシーに関するお問い合わせも同じ窓口で受け付けています。</p>
+<p>端末の種類、OS とアプリのバージョン、操作手順をお知らせください。ホストのアドレス、認証情報、個人の曲名や診断ログは送らないでください。</p>
+
+<h2>ホストがなくても試せます</h2>
+<p>Mac では「別の端末のライブラリに接続…」、iPhone・iPad では「ホストに接続」を開きます。「サンプルライブラリを試す」を選び、「Syncstr Samples」と表示されたら「接続」を押します。アカウント登録は不要です。</p>
+<p>サンプルは読み取り専用です。接続先を変更すると、表示するライブラリが切り替わります。元のホストに戻るには設定の「接続先を変える」からアドレスを入力してください。</p>
+
+<h2>Mac で音楽フォルダを開く</h2>
+<p>「フォルダを選ぶ…」から曲の入ったフォルダを選びます。サブフォルダも読み込みます。曲を追加したときは「ライブラリを更新」を実行します。曲が見つからないときは、音楽ファイルを直接開けること、外付けドライブが接続されていることを確認してください。</p>
+<p><a href="/syncstr/sample/v1/After-Rain.zip" download>サンプルアルバムをダウンロード</a>して、展開したフォルダでも試せます。</p>
+
+<h2>自分のホストにつなぐ</h2>
+<p>Mac で選んだフォルダは自動では共有されません。iPhone や iPad で自分の曲を聴くには、音楽を置く Mac や NAS に別途 Syncstr Headless を用意します。以下は Tailscale を使う例です。</p>
+<ol>
+<li><a href="https://github.com/asonas/syncstr/blob/main/headless/README.md">Syncstr Headless の手順</a>に沿って、専用の保存先と認証情報を作成し、自分が利用できる曲を登録します。</li>
+<li>ホストと再生端末を同じ Tailscale ネットワークに接続します。ホストの API はループバックに限定し、<a href="https://github.com/asonas/syncstr/blob/main/docs/tailscale-setup.md">Tailscale Serve の設定手順</a>に従って、許可した端末だけが接続できるようにしてください。管理用のポートやライブラリをインターネットに公開しないでください。</li>
+<li>アプリで「ホストに接続」または「別の端末のライブラリに接続…」を選び、ホストの HTTPS アドレスを入力します。表示されたアドレスとライブラリ名を確認し、「接続」を押します。</li>
+</ol>
+<p>つながらないときは、ホストの起動状態、ネットワークへの接続、端末のアクセス許可、アドレスの順に確認してください。</p>
+
+<h2>オフラインで聴くには</h2>
+<p>通信できる間に曲やアルバムを端末に保存し、保存が完了したことを確認します。再生キャッシュは容量に応じて整理されるため、確実に持ち出したい曲は保存してください。</p>
+<p><a href="/syncstr/toc/">データの保存と削除について</a></p>
+</article>
+<section id="en" class="prose" lang="en">
+<h2>Syncstr Support</h2>
+<p>Send a direct message to <a href="https://x.com/asonas">@asonas on X</a> for help or privacy requests. Include your device type, OS and app version, and steps to reproduce the issue. Omit credentials, host addresses, personal music details and diagnostic logs.</p>
+<h3>Try the sample library</h3>
+<p>On Mac, select “別の端末のライブラリに接続…”. On iPhone or iPad choose “ホストに接続”. Select “サンプルライブラリを試す”, check that the name is Syncstr Samples, then press “接続”. No account is required. Select an album and tap “再生” to play. Download tracks or albums before going offline.</p>
+<h3>Listen to your own music</h3>
+<p>On Mac, choose “フォルダを選ぶ…” and select a music folder, or extract the <a href="/syncstr/sample/v1/After-Rain.zip">sample ZIP</a> and open its folder. Files stay in place. Selecting a folder does not publish it.</p>
+<p>For access across devices, set up <a href="https://github.com/asonas/syncstr/blob/main/headless/README.md">Syncstr Headless</a> on your Mac or NAS, add your own tracks and <a href="https://github.com/asonas/syncstr/blob/main/docs/tailscale-setup.md">configure HTTPS on a private network</a>. Only allow trusted devices. Enter the HTTPS address in the connection screen and confirm the library name. If it fails, check the server, network, access rules and address.</p>
+</section>

@@ -1,0 +1,18 @@
+{
+  "library": "101bea38-c49a-475a-b9aa-bb5e96d28945",
+  "name": "Syncstr Samples",
+  "marker": "1.e0926afd-7590-41d5-a16a-c62e28841ddc.32ef71d4a8d076af596e50e74b45eb5098e933cf07fb71a47eaa89fe361a3d84",
+  "host": {
+    "id": "e0926afd-7590-41d5-a16a-c62e28841ddc",
+    "address": "https://ason.as",
+    "role": "primary"
+  },
+  "hosts": [
+    {
+      "id": "e0926afd-7590-41d5-a16a-c62e28841ddc",
+      "address": "https://ason.as",
+      "role": "primary"
+    }
+  ],
+  "role": "primary"
+}

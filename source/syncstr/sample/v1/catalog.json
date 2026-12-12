@@ -1,0 +1,1003 @@
+{
+  "id": "101bea38-c49a-475a-b9aa-bb5e96d28945",
+  "name": "Syncstr Samples",
+  "marker": "1.e0926afd-7590-41d5-a16a-c62e28841ddc.32ef71d4a8d076af596e50e74b45eb5098e933cf07fb71a47eaa89fe361a3d84",
+  "entries": [
+    {
+      "track": {
+        "id": "record-1-1",
+        "title": "窓辺",
+        "album": "After Rain",
+        "artist": "Harbor Studies",
+        "albumId": "record-1",
+        "coverArt": "record-1-1",
+        "duration": 37.1219375,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 304342,
+        "addedAt": 1780000000000
+      },
+      "sha256": "86f7b742ea7575a46dc9bc05e6b55b36f08cc1a93c1fa1af70a10a05a7cbe70c",
+      "importedAlbum": {
+        "title": "After Rain",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-1-2",
+        "title": "Passing Clouds",
+        "album": "After Rain",
+        "artist": "Harbor Studies",
+        "albumId": "record-1",
+        "coverArt": "record-1-2",
+        "duration": 34.3595625,
+        "track": 2,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 283089,
+        "addedAt": 1780000000000
+      },
+      "sha256": "c9d2e62ff71fb0bcda4c4397554843c390305a50ee65adebc53846ba2fb63b7d",
+      "importedAlbum": {
+        "title": "After Rain",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-1-3",
+        "title": "街路樹の影",
+        "album": "After Rain",
+        "artist": "Harbor Studies",
+        "albumId": "record-1",
+        "coverArt": "record-1-3",
+        "duration": 32,
+        "track": 3,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 262365,
+        "addedAt": 1780000000000
+      },
+      "sha256": "57aeb56823bc8252c1425f40662c38da5397668e3840357a94b2223b3ed0b53e",
+      "importedAlbum": {
+        "title": "After Rain",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-1-4",
+        "title": "青い傘",
+        "album": "After Rain",
+        "artist": "Harbor Studies",
+        "albumId": "record-1",
+        "coverArt": "record-1-4",
+        "duration": 29.96115625,
+        "track": 4,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 246951,
+        "addedAt": 1780000000000
+      },
+      "sha256": "334f45471638a9008dce53ab8d59a5b99c32e4bf017377e9901d37d0e7971125",
+      "importedAlbum": {
+        "title": "After Rain",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-1-5",
+        "title": "After Rain",
+        "album": "After Rain",
+        "artist": "Harbor Studies",
+        "albumId": "record-1",
+        "coverArt": "record-1-5",
+        "duration": 28.1818125,
+        "track": 5,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 233373,
+        "addedAt": 1780000000000
+      },
+      "sha256": "99932674e40f65a9833a3f793eabe3859225cef7076359eb6e4b89130d53ce0d",
+      "importedAlbum": {
+        "title": "After Rain",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-1-6",
+        "title": "夕暮れの散歩",
+        "album": "After Rain",
+        "artist": "Harbor Studies",
+        "albumId": "record-1",
+        "coverArt": "record-1-6",
+        "duration": 35.1034375,
+        "track": 6,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 287110,
+        "addedAt": 1780000000000
+      },
+      "sha256": "6a7c886cfc0e8fe08a3ec6995903dba24681f44c5ab010ebba1f38ba091baa14",
+      "importedAlbum": {
+        "title": "After Rain",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-2-1",
+        "title": "水平線",
+        "album": "Blue Hour",
+        "artist": "Nami Quartet",
+        "albumId": "record-2",
+        "coverArt": "record-2-1",
+        "duration": 35.1034375,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 287674,
+        "addedAt": 1779913600000
+      },
+      "sha256": "6188a74fa87baf1d0b34b5ac5ce02a818143bd09027c8127af89112eb7433f7d",
+      "importedAlbum": {
+        "title": "Blue Hour",
+        "artist": "Nami Quartet",
+        "albumArtist": "Nami Quartet",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-2-2",
+        "title": "In Blue",
+        "album": "Blue Hour",
+        "artist": "Nami Quartet",
+        "albumId": "record-2",
+        "coverArt": "record-2-2",
+        "duration": 32.6383125,
+        "track": 2,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 266066,
+        "addedAt": 1779913600000
+      },
+      "sha256": "a305d3c2ae88954e3159444bb6586c0dbdf715cb15183261cd72241cc381ad51",
+      "importedAlbum": {
+        "title": "Blue Hour",
+        "artist": "Nami Quartet",
+        "albumArtist": "Nami Quartet",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-3-1",
+        "title": "レモンのかけら",
+        "album": "Citrus",
+        "artist": "Monday Papers",
+        "albumId": "record-3",
+        "coverArt": "record-3-1",
+        "duration": 33.30434375,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 273986,
+        "addedAt": 1779827200000
+      },
+      "sha256": "e3c8af84be3f7bf0552b255a324d7b954583a1da4f6ef6cf930f6352cd4f1a75",
+      "importedAlbum": {
+        "title": "Citrus",
+        "artist": "Monday Papers",
+        "albumArtist": "Monday Papers",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-4-1",
+        "title": "日なた",
+        "album": "Daylight Loop",
+        "artist": "Harbor Studies",
+        "albumId": "record-4",
+        "coverArt": "record-4-1",
+        "duration": 31.69071875,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 260862,
+        "addedAt": 1779740800000
+      },
+      "sha256": "bc23616038ca3c95d3e7eb1814f3c17a557bb8e6203d303fa7dd96f5a08ddd74",
+      "importedAlbum": {
+        "title": "Daylight Loop",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-5-1",
+        "title": "静かな丘",
+        "album": "Echo Field",
+        "artist": "Kite & Reed",
+        "albumId": "record-5",
+        "coverArt": "record-5-1",
+        "duration": 30.23528125,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 248325,
+        "addedAt": 1779654400000
+      },
+      "sha256": "e6c77cb3560e23d169a5b78bee5d968e21728f862eca1eb338a28787ca3be16c",
+      "importedAlbum": {
+        "title": "Echo Field",
+        "artist": "Kite & Reed",
+        "albumArtist": "Kite & Reed",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-6-1",
+        "title": "折り目の向こう",
+        "album": "Folded Maps",
+        "artist": "Monday Papers",
+        "albumId": "record-6",
+        "coverArt": "record-6-1",
+        "duration": 28.915875,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 236766,
+        "addedAt": 1779568000000
+      },
+      "sha256": "5863c66c10d9383eb879ee0bd661bf73428a2e1b4b88a8ddb6b6fefb2ada836b",
+      "importedAlbum": {
+        "title": "Folded Maps",
+        "artist": "Monday Papers",
+        "albumArtist": "Monday Papers",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-7-1",
+        "title": "海辺のガラス",
+        "album": "Glass Tide",
+        "artist": "Nami Quartet",
+        "albumId": "record-7",
+        "coverArt": "record-7-1",
+        "duration": 37.1219375,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 304082,
+        "addedAt": 1779481600000
+      },
+      "sha256": "3ec70c1e372bf738f46d2aaa9fd9854c2f61619c0c7512399d730ee5c5c3610c",
+      "importedAlbum": {
+        "title": "Glass Tide",
+        "artist": "Nami Quartet",
+        "albumArtist": "Nami Quartet",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-8-1",
+        "title": "月の裏庭",
+        "album": "Half Moon",
+        "artist": "Kite & Reed",
+        "albumId": "record-8",
+        "coverArt": "record-8-1",
+        "duration": 35.1034375,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 286899,
+        "addedAt": 1779395200000
+      },
+      "sha256": "a92b0a3ed8ec2acac25cf14df8d37e4dc1277db9b3bd6ada5b091c5bca0c8cb5",
+      "importedAlbum": {
+        "title": "Half Moon",
+        "artist": "Kite & Reed",
+        "albumArtist": "Kite & Reed",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-9-1",
+        "title": "薄明",
+        "album": "Ink Study",
+        "artist": "Monday Papers",
+        "albumId": "record-9",
+        "coverArt": "record-9-1",
+        "duration": 33.30434375,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 271865,
+        "addedAt": 1779308800000
+      },
+      "sha256": "b8b68d2fa46b29ea2c405dde45c0739d0a0b412667e98a6b3ca2f363df65a977",
+      "importedAlbum": {
+        "title": "Ink Study",
+        "artist": "Monday Papers",
+        "albumArtist": "Monday Papers",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-10-1",
+        "title": "六月の霧",
+        "album": "June Mist",
+        "artist": "Nami Quartet",
+        "albumId": "record-10",
+        "coverArt": "record-10-1",
+        "duration": 31.69071875,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 261234,
+        "addedAt": 1779222400000
+      },
+      "sha256": "9e5f4992856caaf4932f20b332aed39b59393499ba2999220d7ad570ca3f32e8",
+      "importedAlbum": {
+        "title": "June Mist",
+        "artist": "Nami Quartet",
+        "albumArtist": "Nami Quartet",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-11-1",
+        "title": "陶片",
+        "album": "Kiln",
+        "artist": "Kite & Reed",
+        "albumId": "record-11",
+        "coverArt": "record-11-1",
+        "duration": 30.23528125,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 247751,
+        "addedAt": 1779136000000
+      },
+      "sha256": "4eb8637697832e5c2ce1f404187ac0f7049c557689ba10b36ce32ca852eb6716",
+      "importedAlbum": {
+        "title": "Kiln",
+        "artist": "Kite & Reed",
+        "albumArtist": "Kite & Reed",
+        "compilationValues": []
+      }
+    },
+    {
+      "track": {
+        "id": "record-12-1",
+        "title": "小さな軌道",
+        "album": "Low Orbit",
+        "artist": "Harbor Studies",
+        "albumId": "record-12",
+        "coverArt": "record-12-1",
+        "duration": 28.915875,
+        "track": 1,
+        "discNumber": 1,
+        "suffix": "m4a",
+        "size": 237434,
+        "addedAt": 1779049600000
+      },
+      "sha256": "db982a8c8461ec9a88210e46cefd7a5c7a1e30a77e5ed65249fcade1152935a4",
+      "importedAlbum": {
+        "title": "Low Orbit",
+        "artist": "Harbor Studies",
+        "albumArtist": "Harbor Studies",
+        "compilationValues": []
+      }
+    }
+  ],
+  "organization": {
+    "albums": [
+      {
+        "id": "record-1",
+        "title": "After Rain",
+        "releases": []
+      },
+      {
+        "id": "record-2",
+        "title": "Blue Hour",
+        "releases": []
+      },
+      {
+        "id": "record-3",
+        "title": "Citrus",
+        "releases": []
+      },
+      {
+        "id": "record-4",
+        "title": "Daylight Loop",
+        "releases": []
+      },
+      {
+        "id": "record-5",
+        "title": "Echo Field",
+        "releases": []
+      },
+      {
+        "id": "record-6",
+        "title": "Folded Maps",
+        "releases": []
+      },
+      {
+        "id": "record-7",
+        "title": "Glass Tide",
+        "releases": []
+      },
+      {
+        "id": "record-8",
+        "title": "Half Moon",
+        "releases": []
+      },
+      {
+        "id": "record-9",
+        "title": "Ink Study",
+        "releases": []
+      },
+      {
+        "id": "record-10",
+        "title": "June Mist",
+        "releases": []
+      },
+      {
+        "id": "record-11",
+        "title": "Kiln",
+        "releases": []
+      },
+      {
+        "id": "record-12",
+        "title": "Low Orbit",
+        "releases": []
+      }
+    ],
+    "tracks": [
+      {
+        "id": "record-1-1",
+        "sha256": "86f7b742ea7575a46dc9bc05e6b55b36f08cc1a93c1fa1af70a10a05a7cbe70c",
+        "imported": {
+          "title": "After Rain",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-1",
+        "title": "窓辺",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-1-2",
+        "sha256": "c9d2e62ff71fb0bcda4c4397554843c390305a50ee65adebc53846ba2fb63b7d",
+        "imported": {
+          "title": "After Rain",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-1",
+        "title": "Passing Clouds",
+        "discNumber": 1,
+        "trackNumber": 2
+      },
+      {
+        "id": "record-1-3",
+        "sha256": "57aeb56823bc8252c1425f40662c38da5397668e3840357a94b2223b3ed0b53e",
+        "imported": {
+          "title": "After Rain",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-1",
+        "title": "街路樹の影",
+        "discNumber": 1,
+        "trackNumber": 3
+      },
+      {
+        "id": "record-1-4",
+        "sha256": "334f45471638a9008dce53ab8d59a5b99c32e4bf017377e9901d37d0e7971125",
+        "imported": {
+          "title": "After Rain",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-1",
+        "title": "青い傘",
+        "discNumber": 1,
+        "trackNumber": 4
+      },
+      {
+        "id": "record-1-5",
+        "sha256": "99932674e40f65a9833a3f793eabe3859225cef7076359eb6e4b89130d53ce0d",
+        "imported": {
+          "title": "After Rain",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-1",
+        "title": "After Rain",
+        "discNumber": 1,
+        "trackNumber": 5
+      },
+      {
+        "id": "record-1-6",
+        "sha256": "6a7c886cfc0e8fe08a3ec6995903dba24681f44c5ab010ebba1f38ba091baa14",
+        "imported": {
+          "title": "After Rain",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-1",
+        "title": "夕暮れの散歩",
+        "discNumber": 1,
+        "trackNumber": 6
+      },
+      {
+        "id": "record-2-1",
+        "sha256": "6188a74fa87baf1d0b34b5ac5ce02a818143bd09027c8127af89112eb7433f7d",
+        "imported": {
+          "title": "Blue Hour",
+          "artist": "Nami Quartet",
+          "albumArtist": "Nami Quartet",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-2",
+        "title": "水平線",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-2-2",
+        "sha256": "a305d3c2ae88954e3159444bb6586c0dbdf715cb15183261cd72241cc381ad51",
+        "imported": {
+          "title": "Blue Hour",
+          "artist": "Nami Quartet",
+          "albumArtist": "Nami Quartet",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-2",
+        "title": "In Blue",
+        "discNumber": 1,
+        "trackNumber": 2
+      },
+      {
+        "id": "record-3-1",
+        "sha256": "e3c8af84be3f7bf0552b255a324d7b954583a1da4f6ef6cf930f6352cd4f1a75",
+        "imported": {
+          "title": "Citrus",
+          "artist": "Monday Papers",
+          "albumArtist": "Monday Papers",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-3",
+        "title": "レモンのかけら",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-4-1",
+        "sha256": "bc23616038ca3c95d3e7eb1814f3c17a557bb8e6203d303fa7dd96f5a08ddd74",
+        "imported": {
+          "title": "Daylight Loop",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-4",
+        "title": "日なた",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-5-1",
+        "sha256": "e6c77cb3560e23d169a5b78bee5d968e21728f862eca1eb338a28787ca3be16c",
+        "imported": {
+          "title": "Echo Field",
+          "artist": "Kite & Reed",
+          "albumArtist": "Kite & Reed",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-5",
+        "title": "静かな丘",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-6-1",
+        "sha256": "5863c66c10d9383eb879ee0bd661bf73428a2e1b4b88a8ddb6b6fefb2ada836b",
+        "imported": {
+          "title": "Folded Maps",
+          "artist": "Monday Papers",
+          "albumArtist": "Monday Papers",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-6",
+        "title": "折り目の向こう",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-7-1",
+        "sha256": "3ec70c1e372bf738f46d2aaa9fd9854c2f61619c0c7512399d730ee5c5c3610c",
+        "imported": {
+          "title": "Glass Tide",
+          "artist": "Nami Quartet",
+          "albumArtist": "Nami Quartet",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-7",
+        "title": "海辺のガラス",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-8-1",
+        "sha256": "a92b0a3ed8ec2acac25cf14df8d37e4dc1277db9b3bd6ada5b091c5bca0c8cb5",
+        "imported": {
+          "title": "Half Moon",
+          "artist": "Kite & Reed",
+          "albumArtist": "Kite & Reed",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-8",
+        "title": "月の裏庭",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-9-1",
+        "sha256": "b8b68d2fa46b29ea2c405dde45c0739d0a0b412667e98a6b3ca2f363df65a977",
+        "imported": {
+          "title": "Ink Study",
+          "artist": "Monday Papers",
+          "albumArtist": "Monday Papers",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-9",
+        "title": "薄明",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-10-1",
+        "sha256": "9e5f4992856caaf4932f20b332aed39b59393499ba2999220d7ad570ca3f32e8",
+        "imported": {
+          "title": "June Mist",
+          "artist": "Nami Quartet",
+          "albumArtist": "Nami Quartet",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-10",
+        "title": "六月の霧",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-11-1",
+        "sha256": "4eb8637697832e5c2ce1f404187ac0f7049c557689ba10b36ce32ca852eb6716",
+        "imported": {
+          "title": "Kiln",
+          "artist": "Kite & Reed",
+          "albumArtist": "Kite & Reed",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-11",
+        "title": "陶片",
+        "discNumber": 1,
+        "trackNumber": 1
+      },
+      {
+        "id": "record-12-1",
+        "sha256": "db982a8c8461ec9a88210e46cefd7a5c7a1e30a77e5ed65249fcade1152935a4",
+        "imported": {
+          "title": "Low Orbit",
+          "artist": "Harbor Studies",
+          "albumArtist": "Harbor Studies",
+          "compilationValues": []
+        },
+        "importedAlbumID": "record-12",
+        "title": "小さな軌道",
+        "discNumber": 1,
+        "trackNumber": 1
+      }
+    ],
+    "aliases": {},
+    "choices": [],
+    "preferred": {},
+    "artwork": {
+      "assets": {
+        "6a302adaf757fd02977d1c717bcf7cb16952cf7e824de5bfc62a466bc6bc948f": "",
+        "8a2034d557ed8116fa7fce62da3053a00c73ac8dd83fbf7bcddc0d927f12d7a5": "",
+        "54c2536064ce7efd9ea066e7e1948f7d790400a394ee6912e780110ddb545cb5": "",
+        "b3d7271ec2391392cc7ddb5f5afd03c492a518f452c2e8855730c5569b38c968": "",
+        "574fdc12534906936aa8fb4156370c777bd24c599c1b95330cdc9f107863a06f": "",
+        "43ff67346024c497265060822061103909da164be2f7791d65e097715f2a9b66": "",
+        "59210095f529b07e4f2962718abd972193070ec4637e51fec68aa33d7a160362": "",
+        "fef0e3d213b609aab416940d5e6827db078b2bccb4f51ce969f14d5ea254e3dc": "",
+        "ffc95f2d431f39ef7376deac90d83fb4e2e8e3607d4b6e71280c6de18ef06589": "",
+        "38428f474bb81749a8b33184a524d6f584decc578031b5fd13f99c135cb15f54": "",
+        "aa9210967f7e616730cafc6f652f6a596b16f215e13ed4a94031f9e14125560a": "",
+        "593814b38396761952c4a6989f8910891f0516a12c932037409272c56dc2d915": ""
+      },
+      "candidates": [
+        {
+          "id": "image-record-1-1",
+          "track": "record-1-1",
+          "source": "folder",
+          "context": "record-1",
+          "asset": "6a302adaf757fd02977d1c717bcf7cb16952cf7e824de5bfc62a466bc6bc948f",
+          "parents": []
+        },
+        {
+          "id": "image-record-1-2",
+          "track": "record-1-2",
+          "source": "folder",
+          "context": "record-1",
+          "asset": "6a302adaf757fd02977d1c717bcf7cb16952cf7e824de5bfc62a466bc6bc948f",
+          "parents": []
+        },
+        {
+          "id": "image-record-1-3",
+          "track": "record-1-3",
+          "source": "folder",
+          "context": "record-1",
+          "asset": "6a302adaf757fd02977d1c717bcf7cb16952cf7e824de5bfc62a466bc6bc948f",
+          "parents": []
+        },
+        {
+          "id": "image-record-1-4",
+          "track": "record-1-4",
+          "source": "folder",
+          "context": "record-1",
+          "asset": "6a302adaf757fd02977d1c717bcf7cb16952cf7e824de5bfc62a466bc6bc948f",
+          "parents": []
+        },
+        {
+          "id": "image-record-1-5",
+          "track": "record-1-5",
+          "source": "folder",
+          "context": "record-1",
+          "asset": "6a302adaf757fd02977d1c717bcf7cb16952cf7e824de5bfc62a466bc6bc948f",
+          "parents": []
+        },
+        {
+          "id": "image-record-1-6",
+          "track": "record-1-6",
+          "source": "folder",
+          "context": "record-1",
+          "asset": "6a302adaf757fd02977d1c717bcf7cb16952cf7e824de5bfc62a466bc6bc948f",
+          "parents": []
+        },
+        {
+          "id": "image-record-2-1",
+          "track": "record-2-1",
+          "source": "folder",
+          "context": "record-2",
+          "asset": "8a2034d557ed8116fa7fce62da3053a00c73ac8dd83fbf7bcddc0d927f12d7a5",
+          "parents": []
+        },
+        {
+          "id": "image-record-2-2",
+          "track": "record-2-2",
+          "source": "folder",
+          "context": "record-2",
+          "asset": "8a2034d557ed8116fa7fce62da3053a00c73ac8dd83fbf7bcddc0d927f12d7a5",
+          "parents": []
+        },
+        {
+          "id": "image-record-3-1",
+          "track": "record-3-1",
+          "source": "folder",
+          "context": "record-3",
+          "asset": "54c2536064ce7efd9ea066e7e1948f7d790400a394ee6912e780110ddb545cb5",
+          "parents": []
+        },
+        {
+          "id": "image-record-4-1",
+          "track": "record-4-1",
+          "source": "folder",
+          "context": "record-4",
+          "asset": "b3d7271ec2391392cc7ddb5f5afd03c492a518f452c2e8855730c5569b38c968",
+          "parents": []
+        },
+        {
+          "id": "image-record-5-1",
+          "track": "record-5-1",
+          "source": "folder",
+          "context": "record-5",
+          "asset": "574fdc12534906936aa8fb4156370c777bd24c599c1b95330cdc9f107863a06f",
+          "parents": []
+        },
+        {
+          "id": "image-record-6-1",
+          "track": "record-6-1",
+          "source": "folder",
+          "context": "record-6",
+          "asset": "43ff67346024c497265060822061103909da164be2f7791d65e097715f2a9b66",
+          "parents": []
+        },
+        {
+          "id": "image-record-7-1",
+          "track": "record-7-1",
+          "source": "folder",
+          "context": "record-7",
+          "asset": "59210095f529b07e4f2962718abd972193070ec4637e51fec68aa33d7a160362",
+          "parents": []
+        },
+        {
+          "id": "image-record-8-1",
+          "track": "record-8-1",
+          "source": "folder",
+          "context": "record-8",
+          "asset": "fef0e3d213b609aab416940d5e6827db078b2bccb4f51ce969f14d5ea254e3dc",
+          "parents": []
+        },
+        {
+          "id": "image-record-9-1",
+          "track": "record-9-1",
+          "source": "folder",
+          "context": "record-9",
+          "asset": "ffc95f2d431f39ef7376deac90d83fb4e2e8e3607d4b6e71280c6de18ef06589",
+          "parents": []
+        },
+        {
+          "id": "image-record-10-1",
+          "track": "record-10-1",
+          "source": "folder",
+          "context": "record-10",
+          "asset": "38428f474bb81749a8b33184a524d6f584decc578031b5fd13f99c135cb15f54",
+          "parents": []
+        },
+        {
+          "id": "image-record-11-1",
+          "track": "record-11-1",
+          "source": "folder",
+          "context": "record-11",
+          "asset": "aa9210967f7e616730cafc6f652f6a596b16f215e13ed4a94031f9e14125560a",
+          "parents": []
+        },
+        {
+          "id": "image-record-12-1",
+          "track": "record-12-1",
+          "source": "folder",
+          "context": "record-12",
+          "asset": "593814b38396761952c4a6989f8910891f0516a12c932037409272c56dc2d915",
+          "parents": []
+        }
+      ],
+      "preferred": {}
+    }
+  },
+  "playlists": [
+    {
+      "id": "samples:dawn",
+      "name": "朝の散歩",
+      "sourceLibrary": "samples",
+      "sourcePlaylist": "dawn",
+      "sourceFingerprint": "0c4f690c8c37ffad73dd6d4d90c6cd5d65c5b2e370304dad3916f3f5c2db788d",
+      "kind": "manual",
+      "definition": {},
+      "items": [
+        {
+          "id": "record-1-1",
+          "sourceTrack": "record-1-1",
+          "title": "窓辺",
+          "trackId": "record-1-1",
+          "sha256": "86f7b742ea7575a46dc9bc05e6b55b36f08cc1a93c1fa1af70a10a05a7cbe70c"
+        },
+        {
+          "id": "record-2-1",
+          "sourceTrack": "record-2-1",
+          "title": "水平線",
+          "trackId": "record-2-1",
+          "sha256": "6188a74fa87baf1d0b34b5ac5ce02a818143bd09027c8127af89112eb7433f7d"
+        },
+        {
+          "id": "record-3-1",
+          "sourceTrack": "record-3-1",
+          "title": "レモンのかけら",
+          "trackId": "record-3-1",
+          "sha256": "e3c8af84be3f7bf0552b255a324d7b954583a1da4f6ef6cf930f6352cd4f1a75"
+        },
+        {
+          "id": "record-4-1",
+          "sourceTrack": "record-4-1",
+          "title": "日なた",
+          "trackId": "record-4-1",
+          "sha256": "bc23616038ca3c95d3e7eb1814f3c17a557bb8e6203d303fa7dd96f5a08ddd74"
+        },
+        {
+          "id": "record-5-1",
+          "sourceTrack": "record-5-1",
+          "title": "静かな丘",
+          "trackId": "record-5-1",
+          "sha256": "e6c77cb3560e23d169a5b78bee5d968e21728f862eca1eb338a28787ca3be16c"
+        },
+        {
+          "id": "record-6-1",
+          "sourceTrack": "record-6-1",
+          "title": "折り目の向こう",
+          "trackId": "record-6-1",
+          "sha256": "5863c66c10d9383eb879ee0bd661bf73428a2e1b4b88a8ddb6b6fefb2ada836b"
+        },
+        {
+          "id": "record-7-1",
+          "sourceTrack": "record-7-1",
+          "title": "海辺のガラス",
+          "trackId": "record-7-1",
+          "sha256": "3ec70c1e372bf738f46d2aaa9fd9854c2f61619c0c7512399d730ee5c5c3610c"
+        },
+        {
+          "id": "record-8-1",
+          "sourceTrack": "record-8-1",
+          "title": "月の裏庭",
+          "trackId": "record-8-1",
+          "sha256": "a92b0a3ed8ec2acac25cf14df8d37e4dc1277db9b3bd6ada5b091c5bca0c8cb5"
+        },
+        {
+          "id": "record-9-1",
+          "sourceTrack": "record-9-1",
+          "title": "薄明",
+          "trackId": "record-9-1",
+          "sha256": "b8b68d2fa46b29ea2c405dde45c0739d0a0b412667e98a6b3ca2f363df65a977"
+        },
+        {
+          "id": "record-10-1",
+          "sourceTrack": "record-10-1",
+          "title": "六月の霧",
+          "trackId": "record-10-1",
+          "sha256": "9e5f4992856caaf4932f20b332aed39b59393499ba2999220d7ad570ca3f32e8"
+        },
+        {
+          "id": "record-11-1",
+          "sourceTrack": "record-11-1",
+          "title": "陶片",
+          "trackId": "record-11-1",
+          "sha256": "4eb8637697832e5c2ce1f404187ac0f7049c557689ba10b36ce32ca852eb6716"
+        },
+        {
+          "id": "record-12-1",
+          "sourceTrack": "record-12-1",
+          "title": "小さな軌道",
+          "trackId": "record-12-1",
+          "sha256": "db982a8c8461ec9a88210e46cefd7a5c7a1e30a77e5ed65249fcade1152935a4"
+        }
+      ]
+    }
+  ],
+  "conflictedPlaylists": []
+}
